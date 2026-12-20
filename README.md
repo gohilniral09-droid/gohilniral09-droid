@@ -17,6 +17,8 @@
 
 ## 👋 About me
 
+<img src="assets/profile.png" align="right" width="210" alt="Photo of Niral Gohil"/>
+
 I'm a **Business Analyst** with **4+ years** of experience on **ERP, CRM, HRMS and LHM** projects.
 I sit between the business and the delivery team: I find out how a process *really* works, write down what needs to change,
 and make sure what gets built is what the business actually needed.
@@ -27,6 +29,7 @@ and make sure what gets built is what the business actually needed.
 - 📊 **I let data speak:** SQL and Power BI to measure where time and money are lost
 - 🛡️ **I keep it compliant:** GDPR, and the basics of the EU AI Act
 
+<br clear="right"/>
 <br/>
 
 ## 🧭 How I work
