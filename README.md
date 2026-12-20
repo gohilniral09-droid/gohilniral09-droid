@@ -32,13 +32,19 @@ and make sure what gets built is what the business actually needed.
 ## 🧭 How I work
 
 ```mermaid
-flowchart LR
-    A["🗣️ Discover<br/>stakeholders & pain points"] --> B["🗺️ Model<br/>AS-IS in BPMN"]
-    B --> C["📊 Measure<br/>SQL · Power BI"]
-    C --> D["✏️ Design<br/>TO-BE & requirements"]
-    D --> E["✅ Validate<br/>UAT & sign-off"]
-    E --> F["📈 Improve<br/>KPIs & backlog"]
-    F -. "continuous improvement" .-> A
+flowchart TB
+    subgraph U["Understand"]
+        direction LR
+        A["🗣️ Discover<br/>stakeholders & pain points"] --> B["🗺️ Model<br/>AS-IS in BPMN"]
+        B --> C["📊 Measure<br/>SQL · Power BI"]
+    end
+    subgraph D2["Deliver"]
+        direction LR
+        D["✏️ Design<br/>TO-BE & requirements"] --> E["✅ Validate<br/>UAT & sign-off"]
+        E --> F["📈 Improve<br/>KPIs & backlog"]
+    end
+    U --> D2
+    D2 -. "continuous improvement" .-> U
     classDef step fill:#EFF6FF,stroke:#2563EB,color:#0B1220
     class A,B,C,D,E,F step
 ```
