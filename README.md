@@ -1,7 +1,7 @@
 <!-- ============================== HEADER ============================== -->
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0B1220,50:1E3A8A,100:2563EB&height=220&section=header&animation=fadeIn&text=Niral%20Gohil&fontSize=60&fontColor=FFFFFF&fontAlignY=38&desc=Business%20Analyst%20%C2%B7%20Process%20%26%20Data%20%C2%B7%20Germany&descSize=18&descAlignY=60" width="100%" alt="Niral Gohil, Business Analyst, Process and Data, Germany"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0B1220,50:1E3A8A,100:2563EB&height=220&section=header&animation=fadeIn&text=Niral%20Gohil&fontSize=60&fontColor=FFFFFF&fontAlignY=38&desc=Business%20Analyst%20%C2%B7%20Process%20and%20Data%20%C2%B7%20Germany&descSize=18&descAlignY=60" width="100%" alt="Niral Gohil, Business Analyst, Process and Data, Germany"/>
 
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3500&pause=900&color=2563EB&center=true&vCenter=true&width=720&lines=Business%20Analyst%20%C2%B7%204%2B%20years;ERP%20%C2%B7%20CRM%20%C2%B7%20HRMS%20projects;BPMN%20%C2%B7%20Requirements%20%C2%B7%20UAT%20%C2%B7%20SQL%20%C2%B7%20Power%20BI;Turning%20messy%20processes%20into%20clear%20decisions" alt="Animated intro: Business Analyst, 4+ years; ERP, CRM, HRMS projects; BPMN, requirements, UAT, SQL, Power BI"/>
 
